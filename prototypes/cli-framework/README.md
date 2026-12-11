@@ -1,6 +1,7 @@
 # PROTOTYPE: CLI framework comparison (throwaway)
 
 Answers the question behind ADR 0001 in spec issue #1: **Crust or no framework (`node:util` `parseArgs` + Zod 4)?**
+**Verdict: Crust**, recorded in `docs/adr/0001-crust-as-the-cli-framework.md` on `main`.
 Nothing here is production code. Run on 2026-12-10 with Node 26.12.0, pnpm 12.23.0, TypeScript 7.0.2, Zod 4.6.7,
 `@crustjs/core` and `@crustjs/extensions` 0.8.0.
 
