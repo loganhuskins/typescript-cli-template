@@ -1,0 +1,9 @@
+{
+  "name": "prototype-no-framework",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "cli": "node src/cli.ts", "typecheck": "tsc --noEmit" },
+  "dependencies": { "zod": "4.6.7" },
+  "devDependencies": { "@types/node": "26.6.11", "typescript": "7.0.2" }
+}
