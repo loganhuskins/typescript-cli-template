@@ -4,6 +4,6 @@ Commands are defined with Crust (`@crustjs/core` and `@crustjs/extensions`, exac
 
 Crust is pre-1.0 with one maintainer and moves fast: the prototype compiles against 0.7.0 but not 0.6.1, released four weeks earlier. An App pinned to a working version is unaffected; the cost is keeping the Template current, so Crust upgrades are deliberate and run the full check. If Crust stalls, the fallback is the no-framework module from the prototype. Tests sit at the process boundary and do not import Crust, so they survive that switch.
 
-One default to override: a command group run with no subcommand prints help and exits 0 under Crust. The Template's convention is exit 2 for usage errors.
+A command group run with no subcommand prints help and exits 0. This is Crust's default and is accepted, because it matches common tools such as `gh`, `docker` and `cargo` and needs no code. Exit 2 covers unknown commands, missing arguments and invalid flags.
 
 The prototype and the two research reports dated 2026-12-10, which cover the other candidates and why they were set aside, are on the `prototype/cli-framework` branch.
