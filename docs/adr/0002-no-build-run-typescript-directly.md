@@ -6,7 +6,7 @@ This holds only under these conditions:
 
 - The clone stays where it is with its dependencies installed. The command is the clone.
 - The `node` found on `PATH` where the command is run strips types. That is the machine's default Node, not the version pinned in the clone.
-- The code keeps to erasable syntax (`erasableSyntaxOnly`), which the shared TypeScript config already enforces.
+- The code keeps to erasable syntax and writes file extensions in imports. The shared TypeScript base enforces neither (it targets a bundler), so the root `tsconfig.json` turns on `erasableSyntaxOnly` and `verbatimModuleSyntax` and sets `module` and `moduleResolution` to `nodenext`.
 - The App is not installed from a registry. Node refuses to strip types under `node_modules`, so publishing to npm would need a build. Publishing is out of scope.
 
 `pnpm link --global` was the first idea, but pnpm 12 has no such option. `pnpm add --global` exists and was not tried; a symlink needs no package manager state.
